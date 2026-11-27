@@ -22,7 +22,7 @@ local BLACKLISTED_USERS = {
     11542536882, -- [Slot 02] Active Target
     11552333914, -- [Slot 03] Khali Slot (Yahan ID paste karein)
     11997940955, -- [Slot 04] Khali Slot
-    0,           -- [Slot 05] Khali Slot
+    10892215537, -- [Slot 05] Khali Slot
     0,           -- [Slot 06] Khali Slot
     0,           -- [Slot 07] Khali Slot
     0,           -- [Slot 08] Khali Slot
